@@ -1,0 +1,175 @@
+#img1{
+    border-radius: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%;
+}
+
+
+.sec2{
+    text-align: center;
+    margin-left: 10px;
+}
+
+
+#img2{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+
+}
+
+
+.sec3{
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  width: 50%;
+}
+
+
+#sec3{
+    text-align: center;
+    margin-left: 10px;
+}
+
+
+
+
+.B{
+    text-align: center;
+    text-justify: inter-word;
+    margin-right: 200px;
+    margin-left: 200px;
+    
+}
+
+
+.D{
+    display: flex;
+    text-align: left;
+    justify-content: space-between;
+}
+
+
+.D img{
+    height: 100px;
+    width: 33%;
+}
+
+
+.C{ margin-left: 450px;
+    text-align: center;
+    height: fit-content;
+    width: 10%;
+}
+
+
+#AA{
+    text-decoration: none;
+    color:white;
+    background-color: black;
+    padding: 1px;
+    margin-left: auto;
+    margin-right: auto;
+}
+   
+
+
+.E{
+    text-align: justify;
+    text-align: center;
+    margin-right: 10px;
+    margin-left: 10px;
+    margin-bottom: 10px;
+}
+
+
+
+.AJ{
+    display: flex;
+    text-align: left;
+    justify-content: space-around;
+}
+
+
+#AZ{
+    background-color: black;
+    height: auto;
+    width: auto;
+    color: black;
+}
+
+
+
+.AJ{
+    background-color: black;
+}
+
+
+#KA{
+    text-decoration: none;
+    color: wheat
+}
+
+
+#KA:hover{
+    background-color:black ;
+    color: white;
+    padding: 2px;
+    transition: 0.5s;
+    text-decoration-color: blue;
+}
+
+
+#AA:hover{
+    color: black;
+    background-color: white;
+    transition: 0.5s;
+    text-decoration-color: blue;
+}
+
+
+#AAA{
+    text-align: left;
+    padding: 10px;
+    width: 50%;;
+}
+
+
+
+D1img{
+    width: 33%;
+}
+
+
+body{
+    background-image: url("image 1.jpg");
+}
+
+
+b{
+    color: white;
+}
+
+
+@media only screen and (max-width: 480px) {
+.img1{
+    border-radius: 50%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%}
+
+  .sec2 {grid-area: 3 / span 6;}
+  .sec3 {grid-area: 4 / span 6;}
+  .AJ {grid-area: 5 / span 6;}
+}
+
+
+
+    
